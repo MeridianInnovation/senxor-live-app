@@ -1,5 +1,22 @@
 # Changelog
 
+## [v1.2.0] - 2026-12-04
+
+### Feat
+
+- Improved thermal image processing and noise reduction, and added a **Temp Correction** setting.
+- Redesigned the app interface for a cleaner, more modern look.
+- Added advanced device register configuration in Settings.
+- Optimized the layout for landscape mode and large-screen devices.
+
+### Fix
+
+- General bug fixes and stability improvements.
+
+### Note
+
+- This version requires updating the native app to v1.2 or later.
+
 ## [v1.1.3] - 2026-11-12
 
 ### Feat

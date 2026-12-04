@@ -1,20 +1,20 @@
+![SenXor Live](docs/screenshots/hero.png)
+
 # SenXor Live
 
-SenXor Live is the mobile companion app for SenXor thermal imaging sensors. It connects to compatible SenXor devices, shows a real-time thermal preview with temperature readouts, and lets you configure sensor settings, capture thermal images and recordings, and manage device calibration from your phone or tablet.
+SenXor Live is the mobile companion app for SenXor thermal imaging sensors. Connect your device to view a real-time thermal preview, adjust image processing and temperature settings, capture thermal photos, and configure device parameters from your phone or tablet.
 
 ## Features
 
-- **Live Preview** — Real-time thermal imaging with live, photo, and video modes.
-- **Temp Info** — Spot temperature at the crosshair and runtime sensor readings such as die temperature.
-- **Colorbar** — Temperature scale below the preview, mapping colors to the current range.
-- **Device Settings** — Connection, image processing, and temperature measurement parameters.
-- **Device Info** — Hardware details, firmware version, frame size, and streaming status.
-- **Photo & Video** — Capture thermal snapshots and recordings from the preview screen.
+- **Live Preview** — Real-time thermal imaging with live and photo modes, rotation, and mirroring.
+- **Image Processing** — Built-in noise reduction and temperature correction for clearer thermal imagery.
+- **Temperature & Colorbar** — Spot temperature readouts, °C/°F unit switching, and adjustable color scale limits.
+- **Photo Capture** — Save thermal snapshots directly to your device.
+- **Device Info** — View device type, serial number, firmware version, and connection status.
+- **Settings & Advanced Control** — Configure device parameters, profiles, and registers.
 
 ## Screenshots
 
-![Live Preview](docs/screenshots/live-preview.png)
+![Live Preview](docs/screenshots/live-preview.png) ![Device Info](docs/screenshots/device-info.png)
 
-![Device Info](docs/screenshots/device-info.png)
-
-![Device Settings](docs/screenshots/settings.png)
+![Landscape Preview](docs/screenshots/landscape-preview.png)
